@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 — Page Not Found | Freelancer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="theme-light">
+  <!-- Standard Freelancer Header & Navigation (Unmodified Official Brand Assets) -->
+  <header class="fl-header">
+    <div class="fl-container fl-header-inner">
+      <div class="fl-nav-left">
+        <a href="#home" class="fl-logo-link" aria-label="Freelancer Home">
+          <img id="flLogoImg" src="assets/FLN_LOGO_WEB.png" alt="Freelancer" class="fl-logo-img" />
+        </a>
+        <nav class="fl-nav-links" aria-label="Primary Navigation">
+          <a href="#hire">Hire Freelancers</a>
+          <a href="#work">Find Work</a>
+          <a href="#solutions">Solutions</a>
+        </nav>
+      </div>
+      <div class="fl-nav-right">
+        <a href="#login" class="fl-link-auth">Log In</a>
+        <a href="#signup" class="fl-link-auth">Sign Up</a>
+        <a href="#post-project" class="fl-btn-cta fl-btn-nav">Post a Project</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Witty Animated 404 Stage -->
+  <main class="fl-main" role="main">
+    <div class="fl-container stage-grid">
+      <!-- Copy Column (100% Live Localizable HTML Text — Zero Text Baked Into SVG) -->
+      <section class="copy-col">
+        <span class="badge-404">404 &middot; PAGE NOT FOUND</span>
+        <h1>Looks like nobody built this page yet.</h1>
+        <p class="lead-copy">
+          You landed on an empty lot. Good news &mdash; millions of freelancers are ready to build almost anything else.
+        </p>
+
+        <div class="cta-row">
+          <a href="#post-project" class="fl-btn-cta fl-btn-primary">Post a Project</a>
+          <a href="#home" class="fl-btn-secondary">Back to Home</a>
+        </div>
+
+        <nav class="secondary-paths" aria-label="Helpful Links">
+          <a href="#how-it-works">How Freelancer Works</a>
+          <span aria-hidden="true">&middot;</span>
+          <a href="#support">Get Support</a>
+          <span aria-hidden="true">&middot;</span>
+          <a href="#home">Home</a>
+        </nav>
+      </section>
+
+      <!-- Original Animated Vector Artwork (Zero Text in SVG, Reads Cleanly at Any Frame / Motion Off) -->
+      <section class="art-col" aria-label="Animated construction crane lifting a missing webpage">
+        <div class="art-frame">
+          <svg id="sceneSvg" viewBox="0 0 560 440" class="scene-svg" role="img" aria-label="A yellow crane hoists a missing webpage up from an empty dotted lot">
+            <defs>
+              <linearGradient id="craneYellow" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#FFD747"/>
+                <stop offset="100%" stop-color="#E1B000"/>
+              </linearGradient>
+              <linearGradient id="pageShadow" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#1772EB" stop-opacity="0.10"/>
+                <stop offset="100%" stop-color="#1772EB" stop-opacity="0.02"/>
+              </linearGradient>
+              <filter id="cardDrop" x="-15%" y="-15%" width="130%" height="135%">
+                <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#0E1724" flood-opacity="0.14"/>
+              </filter>
+            </defs>
+
+            <!-- Soft Ground & Grid Backdrop -->
+            <ellipse cx="320" cy="376" rx="205" ry="20" fill="url(#pageShadow)"/>
+            <line x1="50" y1="372" x2="510" y2="372" stroke="#1772EB" stroke-opacity="0.22" stroke-width="2" stroke-linecap="round"/>
+
+            <!-- Dotted Empty Page Foundation Slot ("Empty Lot") -->
+            <g id="emptySlot">
+              <rect x="235" y="242" width="196" height="126" rx="12" fill="var(--slot-fill)" stroke="#1772EB" stroke-width="2.5" stroke-dasharray="9 7"/>
+              <rect x="255" y="264" width="66" height="10" rx="5" fill="#1772EB" fill-opacity="0.18"/>
+              <rect x="255" y="284" width="150" height="8" rx="4" fill="#1772EB" fill-opacity="0.12"/>
+              <rect x="255" y="300" width="122" height="8" rx="4" fill="#1772EB" fill-opacity="0.12"/>
+              <rect x="255" y="324" width="76" height="22" rx="11" fill="#E60278" fill-opacity="0.18"/>
+            </g>
+
+            <!-- Tower Crane Mast & Base (Original Vector) -->
+            <g id="craneStructure">
+              <!-- Concrete Counterweight Base -->
+              <rect x="86" y="352" width="84" height="20" rx="5" fill="#1772EB"/>
+              <rect x="98" y="340" width="60" height="14" rx="4" fill="#0F4FA8"/>
+              <!-- Vertical Mast -->
+              <rect x="116" y="76" width="24" height="266" rx="4" fill="url(#craneYellow)" stroke="#B88E00" stroke-width="1.5"/>
+              <!-- Cross Trusses -->
+              <g stroke="#B88E00" stroke-width="2" stroke-linecap="round">
+                <line x1="118" y1="100" x2="138" y2="128"/><line x1="138" y1="100" x2="118" y2="128"/>
+                <line x1="118" y1="142" x2="138" y2="170"/><line x1="138" y1="142" x2="118" y2="170"/>
+                <line x1="118" y1="184" x2="138" y2="212"/><line x1="138" y1="184" x2="118" y2="212"/>
+                <line x1="118" y1="226" x2="138" y2="254"/><line x1="138" y1="226" x2="118" y2="254"/>
+                <line x1="118" y1="268" x2="138" y2="296"/><line x1="138" y1="268" x2="118" y2="296"/>
+              </g>
+              <!-- Peak & Stay Cables -->
+              <polygon points="112,76 128,44 144,76" fill="#E1B000"/>
+              <line x1="128" y1="46" x2="72" y2="78" stroke="#E1B000" stroke-width="2.5"/>
+              <line x1="128" y1="46" x2="430" y2="78" stroke="#E1B000" stroke-width="2.5"/>
+              <!-- Horizontal Jib Boom -->
+              <rect x="64" y="74" width="398" height="16" rx="4" fill="url(#craneYellow)" stroke="#B88E00" stroke-width="1.5"/>
+              <!-- Counterweight -->
+              <rect x="68" y="88" width="34" height="22" rx="4" fill="#1772EB"/>
+              <!-- Operator Cab -->
+              <rect x="110" y="64" width="36" height="28" rx="6" fill="#1772EB"/>
+              <rect x="116" y="69" width="24" height="13" rx="3" fill="#CFE2FF"/>
+            </g>
+
+            <!-- Playful Safety Hard-Hat on Corner of Empty Slot -->
+            <g id="hardHat" transform="translate(414, 344)">
+              <path d="M4 22 C4 8, 36 8, 36 22 Z" fill="#FFD747" stroke="#B88E00" stroke-width="1.5"/>
+              <rect x="16" y="9" width="8" height="13" rx="2" fill="#E1B000"/>
+              <rect x="0" y="21" width="40" height="5" rx="2.5" fill="#E1B000"/>
+            </g>
+
+            <!-- Animated Trolley + Cable + Hook + Hoisted Mini Webpage Card -->
+            <g id="trolleyGroup" transform="translate(333, 90)">
+              <!-- Trolley Block -->
+              <rect x="-18" y="-4" width="36" height="12" rx="4" fill="#E60278"/>
+              <!-- Dynamic Vertical Cable -->
+              <line id="cableLine" x1="0" y1="8" x2="0" y2="72" stroke="#475569" stroke-width="2.6" stroke-linecap="round"/>
+
+              <!-- Hook + Suspended Webpage Assembly -->
+              <g id="payloadGroup" transform="translate(0, 72)">
+                <!-- Hook -->
+                <circle cx="0" cy="0" r="5" fill="#E1B000"/>
+                <path d="M0 5 L0 14 C0 21, 9 21, 9 14" fill="none" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+                <!-- Mini Webpage Card (Pure Geometric Shapes — Zero Text!) -->
+                <g id="pageCard" transform="translate(-88, 16)" filter="url(#cardDrop)">
+                  <rect x="0" y="0" width="176" height="114" rx="10" fill="var(--card-bg)" stroke="#E2E8F0" stroke-width="1.5"/>
+                  <!-- Pink Top Bar -->
+                  <rect x="0" y="0" width="176" height="24" rx="10" fill="#E60278"/>
+                  <rect x="0" y="14" width="176" height="10" fill="#E60278"/>
+                  <circle cx="14" cy="12" r="3" fill="#FFFFFF" fill-opacity="0.85"/>
+                  <circle cx="24" cy="12" r="3" fill="#FFD747"/>
+                  <circle cx="34" cy="12" r="3" fill="#FFFFFF" fill-opacity="0.5"/>
+                  <!-- Abstract Content Blocks -->
+                  <rect x="14" y="36" width="84" height="12" rx="4" fill="#1772EB"/>
+                  <rect x="14" y="56" width="148" height="8" rx="4" fill="var(--skeleton)"/>
+                  <rect x="14" y="70" width="118" height="8" rx="4" fill="var(--skeleton)"/>
+                  <rect x="14" y="88" width="64" height="14" rx="7" fill="#E60278"/>
+                  <rect x="86" y="88" width="44" height="14" rx="7" fill="#FFD747"/>
+                </g>
+              </g>
+            </g>
+
+            <!-- Cheer Sparkles when touching down -->
+            <g id="sparkGroup" opacity="0">
+              <circle cx="222" cy="238" r="5" fill="#E60278"/>
+              <circle cx="442" cy="242" r="4.5" fill="#FFD747"/>
+              <circle cx="230" cy="364" r="4" fill="#1772EB"/>
+            </g>
+          </svg>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Minimal Demo Control Pill (Hidden cleanly when ?clean=1 is passed) -->
+  <div id="demoControls" class="demo-pill" role="region" aria-label="Prototype Controls">
+    <button type="button" id="toggleThemeBtn" class="pill-btn">Switch to Dark Mode</button>
+    <button type="button" id="toggleMotionBtn" class="pill-btn">Reduced Motion: Off</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
