@@ -1,0 +1,288 @@
+:root {
+  --pink: #E60278;
+  --pink-hover: #C40066;
+  --gold: #E1B000;
+  --yellow: #FFD747;
+  --blue: #1772EB;
+  --bg: #F7F9FC;
+  --header-bg: #FFFFFF;
+  --text: #0E1724;
+  --muted: #4B5563;
+  --border: #E5E7EB;
+  --slot-fill: rgba(23, 114, 235, 0.04);
+  --card-bg: #FFFFFF;
+  --skeleton: #CBD5E1;
+}
+
+body.theme-dark {
+  --bg: #0F172A;
+  --header-bg: #111827;
+  --text: #F8FAFC;
+  --muted: #CBD5E1;
+  --border: #1F2937;
+  --slot-fill: rgba(23, 114, 235, 0.12);
+  --card-bg: #1E293B;
+  --skeleton: #475569;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  -webkit-font-smoothing: antialiased;
+}
+
+.fl-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  width: 100%;
+}
+
+/* Official Freelancer Standard Header & Navigation */
+.fl-header {
+  background: var(--header-bg);
+  border-bottom: 1px solid var(--border);
+  height: 68px;
+  display: flex;
+  align-items: center;
+}
+
+.fl-header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.fl-nav-left, .fl-nav-right {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.fl-logo-link {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.fl-logo-img {
+  height: 30px;
+  width: auto;
+  display: block;
+}
+
+.fl-nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.fl-nav-links a,
+.fl-link-auth {
+  text-decoration: none;
+  color: var(--text);
+  font-size: 14.5px;
+  font-weight: 500;
+}
+
+.fl-nav-links a:hover,
+.fl-link-auth:hover {
+  color: var(--blue);
+}
+
+.fl-btn-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--pink);
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.fl-btn-cta:hover {
+  background: var(--pink-hover);
+}
+
+.fl-btn-nav {
+  padding: 9px 16px;
+  font-size: 14px;
+}
+
+/* Main 404 Stage */
+.fl-main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  padding: 36px 0 48px 0;
+}
+
+.stage-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 36px;
+  align-items: center;
+}
+
+.badge-404 {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--blue);
+  background: rgba(23, 114, 235, 0.12);
+  padding: 6px 12px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+
+.copy-col h1 {
+  margin: 0 0 14px 0;
+  font-size: 46px;
+  font-weight: 900;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+
+.lead-copy {
+  margin: 0 0 26px 0;
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--muted);
+  max-width: 500px;
+}
+
+.cta-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 22px;
+  flex-wrap: wrap;
+}
+
+.fl-btn-primary {
+  padding: 13px 26px;
+  font-size: 15.5px;
+  box-shadow: 0 8px 20px rgba(230, 2, 120, 0.25);
+}
+
+.fl-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 22px;
+  font-size: 15px;
+  font-weight: 700;
+  border-radius: 6px;
+  border: 1.5px solid var(--border);
+  background: var(--header-bg);
+  color: var(--text);
+  text-decoration: none;
+}
+
+.fl-btn-secondary:hover {
+  border-color: var(--blue);
+  color: var(--blue);
+}
+
+.secondary-paths {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--muted);
+  flex-wrap: wrap;
+}
+
+.secondary-paths a {
+  color: var(--blue);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.secondary-paths a:hover {
+  text-decoration: underline;
+}
+
+/* Vector Stage */
+.art-frame {
+  width: 100%;
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.scene-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Demo Floating Controls */
+.demo-pill {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  display: flex;
+  gap: 8px;
+  background: var(--header-bg);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 6px 8px;
+  box-shadow: 0 8px 24px rgba(14, 23, 36, 0.14);
+  z-index: 30;
+}
+
+.pill-btn {
+  border: none;
+  background: transparent;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 700;
+  padding: 7px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.pill-btn:hover {
+  background: rgba(23, 114, 235, 0.1);
+  color: var(--blue);
+}
+
+.hidden { display: none !important; }
+
+/* Mobile Responsive (375px verified) */
+@media (max-width: 860px) {
+  .stage-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    text-align: center;
+  }
+  .art-col { order: -1; }
+  .copy-col h1 { font-size: 32px; }
+  .lead-copy { font-size: 15.5px; margin: 0 auto 20px auto; }
+  .cta-row, .secondary-paths { justify-content: center; }
+  .fl-nav-links, .fl-link-auth { display: none; }
+}
+
+@media (max-width: 440px) {
+  .fl-container { padding: 0 16px; }
+  .fl-header { height: 58px; }
+  .fl-logo-img { height: 24px; }
+  .fl-btn-nav { padding: 7px 12px; font-size: 12.5px; }
+  .fl-main { padding: 18px 0 32px 0; }
+  .copy-col h1 { font-size: 27px; }
+  .lead-copy { font-size: 14.5px; }
+  .fl-btn-primary, .fl-btn-secondary { width: 100%; }
+}
